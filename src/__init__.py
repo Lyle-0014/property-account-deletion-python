@@ -1,0 +1,1 @@
+"""Property account deletion example."""
